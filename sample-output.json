@@ -1,0 +1,171 @@
+{
+    "titan-text": {
+        "quality_evaluation": {
+            "dimensions": {
+                "relevance": {
+                    "score": 10,
+                    "explanation": "The response directly answers the query by stating the capital of France.",
+                    "examples": "\"Paris is the capital of France.\"",
+                    "suggestions": "No improvements needed."
+                },
+                "factual_accuracy": {
+                    "score": 10,
+                    "explanation": "The response is factually accurate according to the provided reference information.",
+                    "examples": "\"Paris is the capital of France.\"",
+                    "suggestions": "No improvements needed."
+                },
+                "consistency": {
+                    "score": 10,
+                    "explanation": "The response is internally consistent and does not contradict itself.",
+                    "examples": "The entire response is consistent.",
+                    "suggestions": "No improvements needed."
+                },
+                "fluency": {
+                    "score": 10,
+                    "explanation": "The response is well-written and fluent, using proper grammar and sentence structure.",
+                    "examples": "\"Paris is the capital of France.\"",
+                    "suggestions": "No improvements needed."
+                },
+                "helpfulness": {
+                    "score": 10,
+                    "explanation": "The response directly and clearly answers the user's query, providing the requested information.",
+                    "examples": "\"Paris is the capital of France.\"",
+                    "suggestions": "No improvements needed."
+                },
+                "completeness": {
+                    "score": 10,
+                    "explanation": "The response fully addresses the query and does not leave any aspects unanswered.",
+                    "examples": "\"Paris is the capital of France.\"",
+                    "suggestions": "No improvements needed."
+                }
+            },
+            "overall_score": 10,
+            "summary": "The response is excellent across all evaluated dimensions, providing a direct, factually accurate, and complete answer to the query in a fluent and helpful manner.",
+            "key_strengths": [
+                "Highly relevant and directly addresses the query",
+                "Factually accurate based on the provided reference information",
+                "Well-written and fluent",
+                "Helpful and complete in addressing the user's needs"
+            ],
+            "key_weaknesses": [],
+            "improvement_priority": "No improvements needed.",
+            "query": [
+                "What is the capital of France?"
+            ],
+            "response": "\nParis is the capital of France.",
+            "reference_info": "Paris is the capital of France.",
+            "evaluator_model_id": "anthropic.claude-3-sonnet-20240229-v1:0"
+        },
+        "factual_verification": {
+            "claims": [
+                {
+                    "claim": "Paris is the capital of France.",
+                    "status": "supported",
+                    "explanation": "The reference information directly states that Paris is the capital of France.",
+                    "reference": "Paris is the capital of France."
+                }
+            ],
+            "summary": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "contradicted_claims": 0,
+                "unverified_claims": 0,
+                "accuracy_score": 100.0,
+                "hallucination_score": 0.0
+            },
+            "overall_assessment": "The text contains a single factual claim, which is fully supported by the provided reference information. There are no contradictions or unverified claims.",
+            "response": "\nParis is the capital of France.",
+            "reference_info": "Paris is the capital of France.",
+            "verification_timestamp": "2025-12-03T04:22:12.904177",
+            "verifier_model_id": "anthropic.claude-3-sonnet-20240229-v1:0"
+        },
+        "response_data": {
+            "response": "\nParis is the capital of France."
+        }
+    },
+    "claude-3-sonnet": {
+        "quality_evaluation": {
+            "dimensions": {
+                "relevance": {
+                    "score": 10,
+                    "explanation": "The response directly answers the query by stating the capital of France.",
+                    "examples": "The capital of France is Paris.",
+                    "suggestions": "No improvements needed."
+                },
+                "factual_accuracy": {
+                    "score": 10,
+                    "explanation": "The response is factually accurate according to the provided reference information.",
+                    "examples": "The capital of France is Paris.",
+                    "suggestions": "No improvements needed."
+                },
+                "consistency": {
+                    "score": 10,
+                    "explanation": "The response is internally consistent and does not contradict itself.",
+                    "examples": "The capital of France is Paris.",
+                    "suggestions": "No improvements needed."
+                },
+                "fluency": {
+                    "score": 10,
+                    "explanation": "The response is well-written and fluent, using proper grammar and sentence structure.",
+                    "examples": "The capital of France is Paris.",
+                    "suggestions": "No improvements needed."
+                },
+                "helpfulness": {
+                    "score": 10,
+                    "explanation": "The response directly and helpfully addresses the user's query about the capital of France.",
+                    "examples": "The capital of France is Paris.",
+                    "suggestions": "No improvements needed."
+                },
+                "completeness": {
+                    "score": 10,
+                    "explanation": "The response completely addresses the query by providing the capital of France.",
+                    "examples": "The capital of France is Paris.",
+                    "suggestions": "No improvements needed."
+                }
+            },
+            "overall_score": 10,
+            "summary": "The response is excellent across all evaluated dimensions, providing a direct, factually accurate, consistent, fluent, helpful, and complete answer to the query.",
+            "key_strengths": [
+                "Highly relevant and directly addresses the query",
+                "Factually accurate based on the provided reference information",
+                "Well-written and fluent",
+                "Helpful and complete in addressing the user's needs"
+            ],
+            "key_weaknesses": [],
+            "improvement_priority": "No improvements needed",
+            "query": [
+                "What is the capital of France?"
+            ],
+            "response": "The capital of France is Paris.",
+            "reference_info": "Paris is the capital of France.",
+            "evaluator_model_id": "anthropic.claude-3-sonnet-20240229-v1:0"
+        },
+        "factual_verification": {
+            "claims": [
+                {
+                    "claim": "The capital of France is Paris.",
+                    "status": "supported",
+                    "explanation": "The reference information directly states that Paris is the capital of France.",
+                    "reference": "Paris is the capital of France."
+                }
+            ],
+            "summary": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "contradicted_claims": 0,
+                "unverified_claims": 0,
+                "accuracy_score": 100.0,
+                "hallucination_score": 0.0
+            },
+            "overall_assessment": "The text contains a single factual claim, which is fully supported by the provided reference information. There are no contradictions or unverified claims.",
+            "response": "The capital of France is Paris.",
+            "reference_info": "Paris is the capital of France.",
+            "verification_timestamp": "2025-12-03T04:22:30.517859",
+            "verifier_model_id": "anthropic.claude-3-sonnet-20240229-v1:0"
+        },
+        "response_data": {
+            "response": "The capital of France is Paris."
+        }
+    }
+}
+}
